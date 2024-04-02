@@ -34,6 +34,3 @@ Decide qué instrucciones ejecutar dependiendo si una condición es verdadera o 
 
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/f3654657-b737-49cb-ae43-5e5b8c1bc11d)
-
-
-
