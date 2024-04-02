@@ -19,3 +19,41 @@ Salida de datos.
 Guarda datos enteros.
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/8823f56c-5946-4f39-ba20-a1b2a646cc4f)
+
+
+## Io
+Guarda números de punto flotante.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/7a737090-c483-4a94-a73c-a605c2c3b9cd)
+
+
+## Ganimedes
+Guarda números enteros y de punto flotante.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/a6d68b31-4646-4fb5-820b-7579758818a4)
+
+
+## Calisto
+Almacena símbolos o caracteres.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/18e76806-3d10-4fff-935c-fe6f9c6080b1)
+
+
+## Amaltea
+Almacena cadenas de caracteres.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/930f1a71-5bee-4f64-8ff9-e0b8b115128f)
+
+
+## Kallichore
+Guarda caracteres con el significado de verdadero o falso.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/66aaf9e1-cda3-401b-afeb-7b6678f38ece)
+
+
+## Elara
+Almacena números decimales.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/285f99cd-57b1-4ede-8c71-2323217e071e)
+
+
