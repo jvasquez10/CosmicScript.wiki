@@ -32,6 +32,3 @@ Utilizamos nombres de cometas para diferentes tipos de comentarios, como "// Iso
 
 * Palabras Reservadas:
 Se emplean nombres de planetas enanos como palabras reservadas, como "Main", "void", "Class", etc., para definir elementos esenciales del lenguaje.
-
-* Operadores Aritméticos, Asignación, Igualdad y Relaciones:
-Los operadores aritméticos y relacionales se representan con nombres de nebulosas, como "NebuOrion" para suma, "NebuLaguna" para resta, etc.
