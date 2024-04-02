@@ -9,3 +9,15 @@ _Pero el cosmos es vasto y diverso, y en CosmicScript, las opciones son igualmen
 _Con esta introducción a las sentencias de control en CosmicScript, nos embarcamos en un viaje emocionante a través del espacio y el tiempo de la programación, donde los elementos del cosmos se entrelazan con la lógica del código para crear experiencias de programación verdaderamente únicas y envolventes._
 
 ![](https://th.bing.com/th/id/OIG4.BNUSNZxnEQnv9r2pwxVZ?pid=ImgGn)
+
+
+## Tierra
+Ejecuta las instrucciones sólo si se cumple una condición.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/8cd3081a-93a3-4ccb-ad7d-3184535cccab)
+
+
+## Luna
+Decide qué instrucciones ejecutar dependiendo si una condición es verdadera o falsa.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/1262f7b1-f53e-40ef-84b0-c2f60b379564)
