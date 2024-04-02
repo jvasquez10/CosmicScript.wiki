@@ -4,5 +4,4 @@ CosmicScript es un analizador sintáctico y léxico para el proyecto de Compilad
 Características:
 Análisis Sintáctico y Léxico.
 Inspiración celestial en su diseño.
-Espacio colaborativo para estudiantes y profesores de la UMG.
 Únete a nosotros mientras exploramos las profundidades del análisis de código con CosmicScript.
