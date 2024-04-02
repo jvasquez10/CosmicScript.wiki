@@ -21,3 +21,19 @@ Ejecuta las instrucciones sólo si se cumple una condición.
 Decide qué instrucciones ejecutar dependiendo si una condición es verdadera o falsa.
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/1262f7b1-f53e-40ef-84b0-c2f60b379564)
+
+
+## Marte - Deimos - Fobos - Dione
+* Marte: Es una estructura que evalúa más de un caso y se caracteriza por seleccionar una opción entre varias.
+
+* Deimos: Caso que se evalúa para encontrar el caso que corresponde en un Marte.
+
+* Fobos: Opción del Marte para cuando no se encuentra el caso dado.
+
+* Dione: Es utilizada para detener la ejecución de un ciclo iterativo de un bloque de Marte.
+
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/f3654657-b737-49cb-ae43-5e5b8c1bc11d)
+
+
+
