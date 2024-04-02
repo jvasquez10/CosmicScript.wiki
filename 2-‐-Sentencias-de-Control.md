@@ -8,9 +8,6 @@ Pero el cosmos es vasto y diverso, y en CosmicScript, las opciones son igualment
 
 Con esta introducción a las sentencias de control en CosmicScript, nos embarcamos en un viaje emocionante a través del espacio y el tiempo de la programación, donde los elementos del cosmos se entrelazan con la lógica del código para crear experiencias de programación verdaderamente únicas y envolventes.
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/ad5e7753-7bc1-45a4-b53c-d415ecc1e2ab)
-
-
 ## Tierra
 Ejecuta las instrucciones sólo si se cumple una condición.
 
