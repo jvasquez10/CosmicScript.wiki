@@ -10,16 +10,16 @@ Con estas analogías cósmicas, CosmicScript nos invita a explorar los rincones 
 ## Jupiter
 El número de iteraciones se establece al inicio y se repite mientras se cumpla una condición.
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/09f577eb-4231-4f76-aa00-fb616ebb7596)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/a2f30c09-a105-4f5c-96fe-dce1e243de6c)
 
 
 ## Saturno
 Ejecuta una secuencia de instrucciones mientras una condición sea verdadera pero al inicio del bucle.
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/899ad168-6fa8-4aae-b11b-34baf4a240fd)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/36ad0fd1-bef4-4536-9398-74181173b755)
 
 
 ## Jano Saturno
 Ejecuta una secuencia de instrucciones mientras una condición sea verdadera pero en la ultima parte del bucle.
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/811ea0b6-a0c0-4ea7-aa3b-46a04e9e7e5e)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/4917cfac-bf55-42b9-85bb-66d8b1dc9d15)
