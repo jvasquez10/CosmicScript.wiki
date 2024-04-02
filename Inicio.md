@@ -32,3 +32,6 @@ Utilizamos nombres de cometas para diferentes tipos de comentarios, como "// Iso
 
 * Palabras Reservadas:
 Se emplean nombres de planetas enanos como palabras reservadas, como "Main", "void", "Class", etc., para definir elementos esenciales del lenguaje.
+
+* Operadores Aritméticos:
+En un principio se estableció utilizar nombres de nebulosas pero al momento de realizar las pruebas de código se volvía muy complejo ya que todo serian únicamente palabras, por lo que optamos por buscar signos que fueran similares en la tabla del código ASCII para poder utilizarlos como operadores.
