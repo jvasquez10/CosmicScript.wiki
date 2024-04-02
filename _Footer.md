@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1TZfH3TH660JJbuIhRNsK2bvmN21So5OD/view?usp=sharing)
+![CosmicScript](https://doubleblindmag.com/wp-content/uploads/2023/07/the-cosmic-joke.webp)
