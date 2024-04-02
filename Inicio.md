@@ -7,7 +7,7 @@ Este proyecto surge de la convicción de que el estudio del espacio puede propor
 El diseño de este nuevo lenguaje de programación se basa en nombres extraídos del espacio y la galaxia. Nos proponemos capturar la elegancia de los movimientos planetarios, la complejidad de las estructuras estelares y la armonía del universo. Al hacerlo, buscamos no solo crear una herramienta más poderosa para resolver problemas informáticos, sino también establecer un puente entre la ciencia del espacio y la tecnología de la programación.
 
 
-## **Características:**
+## **Características**
 
 * Sentencias de Control:
 Utilizamos nombres de planetas y lunas para las sentencias de control. Por ejemplo, "Tierra" para "if", "Luna" para "else", "Marte" para "switch", y sus lunas respectivas para "case" y "default".
