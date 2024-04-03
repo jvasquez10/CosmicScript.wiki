@@ -8,21 +8,31 @@ Realiza la suma   de valores o concatenación de cadenas. (alt+159)
 ## ± 
 Realiza la resta de   valores. (alt+241)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/1bc8aa3d-4103-4102-b1ba-f2043c514b38)
+
 
 ## ¥ 
 Realiza la   multiplicación de valores. (alt+190)
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/fe3118c0-f208-4957-baa0-4f719c46721d)
 
 
 ## \ 
 Realiza la División   de valores.(alt+92)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/233659ec-a950-41fd-9559-4a9c8386ea40)
+
 
 ## ‗ 
 Operador de   Asignación. (alt+242)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/b31b8079-4286-4c7b-9b20-bf43a30826fe)
+
 
 ## ‗‗ 
 Utilizado para   comparar si dos valores son iguales. (alt+242)*2
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/c6d6a5cf-a6e3-4d1e-83ad-35835cdeb087)
 
 
 ## ╚ 
