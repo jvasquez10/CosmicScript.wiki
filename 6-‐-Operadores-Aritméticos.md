@@ -2,6 +2,8 @@
 Realiza la suma   de valores o concatenación de cadenas. (alt+159)
 
  
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/1f2b9429-7199-40ad-8e32-a453911f373e)
+
 
 ## ± 
 Realiza la resta de   valores. (alt+241)
