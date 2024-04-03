@@ -42,83 +42,103 @@ Utilizado para verificar si un valor es menor que otro. (alt+200)
 
 
 ## ╝ 
-Utilizado para   verificar si un valor es mayor que otro. (alt+188)
+Utilizado para verificar si un valor es mayor que otro. (alt+188)
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/f3f82460-04a6-4a4d-9ea3-35cb21948456)
 
 
 ## ‗╝ 
-Utilizado para   verificar si un valor es mayor o igual que otro. (alt+242 + alt+188)
+Utilizado para verificar si un valor es mayor o igual que otro. (alt+242 + alt+188)
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/7466dc68-93b2-48e6-ae65-ea3b8625f207)
 
 
 ## ‗╚ 
-Utilizado para   verificar si un valor es menor o igual que otro. (alt+242 + alt+242)
+Utilizado para verificar si un valor es menor o igual que otro. (alt+242 + alt+242)
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/34b6eea5-ffbc-4faa-be88-315628058792)
 
 
 ## ┤‗ 
-Utilizado para   verificar si dos valores son diferentes. (alt+180 + alt+242)
+Utilizado para verificar si dos valores son diferentes. (alt+180 + alt+242)
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/52f034e0-e2ea-4218-b95b-7275424689a0)
 
 
 ## µµ 
-Utilizado para   realizar una operación lógica AND entre dos expresiones booleanas. (alt+230) *2
+Utilizado para realizar una operación lógica AND entre dos expresiones booleanas. (alt+230) *2
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/3710429e-3fda-4a49-81ec-003b60b1fb44)
 
 
 ## ║ 
-Utilizado para   realizar una operación lógica OR entre dos expresiones booleanas. (alt+186)
+Utilizado para realizar una operación lógica OR entre dos expresiones booleanas. (alt+186)
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/5561a33f-a24b-4c70-a22e-c79247783ed3)
 
 
 ## ¢ 
-Módulo, devuelve el   resto de una división. (alt+189)
+Módulo, devuelve el resto de una división. (alt+189)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/c7ae00a9-1c9e-463d-b395-0f2fd1b07298)
 
 
 ## ¦ 
-Utilizado para   delimitar cadenas de texto en Java. (alt+221)
+Utilizado para delimitar cadenas de texto en Java. (alt+221)
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/1f6343de-271c-4c48-b9c0-4f2c7d099090)
 
 
 ## └ 
 Utilizado para agrupar expresiones y   controlar el orden de evaluación en operaciones matemáticas o en llamadas a   métodos. (alt+192)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/8dac749b-07c8-4940-a7fa-5afd28e87764)
+
 
 ## ┘ 
 Utilizado para cerrar   grupos de expresiones. (alt+217)
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/ca878623-c4b2-469a-8a62-0f09a36f9b82)
 
 
 ├ 
 Utilizado para   delimitar bloques de código en Java. (alt+195)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/5fc8cf9f-eba4-476d-be0e-2f47c0723f5c)
+
 
 ## ┤ 
 Utilizado para cerrar   bloques de código. (alt+180)
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/f8e46ea1-5ea1-426b-918e-6191473e6516)
 
 
 ƒƒ 
 Operador utilizado   para aumentar el valor de una variable en uno. (alt+159) *2
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/8fb84fa0-e5e3-4cfc-80a7-18d63eddd91d)
+
 
 ## ±± 
 Operador utilizado   para disminuir el valor de una variable en uno. (alt+241) *2
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/5d3cf55e-402c-490c-ae15-3a0fbf3395cd)
 
 
 ## ° 
 Utilizado para delimitar caracteres   individuales en Java. (alt+248)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/f03736da-238e-4ff4-87a0-e86c536e871c)
+
 
 ## ┌ 
 La declaración de un   array. (alt+218)
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/9bf85fce-8a43-48ed-b3fc-c8266af8cb23)
 
 
 ## ┐ 
 La declaración de un   array. (alt+191)
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/ad1d6aa2-f73c-499a-9a20-3db243f7b1fc)
 
