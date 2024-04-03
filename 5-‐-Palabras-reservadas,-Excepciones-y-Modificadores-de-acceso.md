@@ -8,6 +8,7 @@ Además, las palabras reservadas como "Ceres", "Pluton", "Haumea", "Makemake", "
 
 En conjunto, estas palabras reservadas, excepciones y modificadores de acceso forman el tejido cósmico de CosmicScript, proporcionando las herramientas necesarias para explorar y conquistar los desafíos de la programación en el vasto universo digital.
 
+# Palabras Reservadas
 
 ## Ceres
 Sirve como punto de partida para la ejecución del programa.
@@ -53,6 +54,29 @@ Hidra: Es un atributo (no un método) que se utiliza para obtener el tamaño de 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/60ea2f0b-1c41-4b91-ba9e-56b2a6cb63a3)
 
 
+# Modificadores de Acceso
+
+## Andromeda
+Si un componente de una clase es Andromeda, tendremos acceso a él desde cualquier clase o instancia sin importar el paquete o procedencia de ésta.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/c6990ec3-9200-42d0-a787-a5281f97d418)
+
+## GalaxTriangulo
+Limita la visibilidad de datos y métodos dentro de una sola clase.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/35731407-e60e-4cc0-ab2e-6d2a1924b54e)
 
 
+## ViaLactea
+El campo o método es visible en la clase en donde se define y en cualquiera de sus subclases.
 
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/ce9af51c-3228-482f-8d4f-28216b85e137)
+
+
+# Excepciones
+
+
+## Hale - Bop
+Permite “intentar (Hale)” ejecutar el código y “atrapar (Bop)” errores que pueden ocurrir en él.
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/5ab2aa96-0460-47c2-a01c-e64d8ee0e704)
