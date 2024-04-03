@@ -7,6 +7,8 @@ Así como la Tierra actúa como un punto de referencia sólido en el sistema sol
 Pero el cosmos es vasto y diverso, y en CosmicScript, las opciones son igualmente amplias. En lugar de simplemente cambiar entre dos caminos, podemos aventurarnos en un sistema solar de posibilidades con la sentencia "Marte", los casos específicos se despliegan con las lunas de Marte: "Deimos" y "Fobos", proporcionando una gama completa de opciones para dirigir el flujo del programa.
 
 Con esta introducción a las sentencias de control en CosmicScript, nos embarcamos en un viaje emocionante a través del espacio y el tiempo de la programación, donde los elementos del cosmos se entrelazan con la lógica del código para crear experiencias de programación verdaderamente únicas y envolventes.
+***
+
 
 ## Tierra
 Ejecuta las instrucciones sólo si se cumple una condición.
@@ -31,3 +33,5 @@ Decide qué instrucciones ejecutar dependiendo si una condición es verdadera o 
 
 
 ![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/f3654657-b737-49cb-ae43-5e5b8c1bc11d)
+
+***
