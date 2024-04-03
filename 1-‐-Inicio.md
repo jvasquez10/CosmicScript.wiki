@@ -35,3 +35,5 @@ Se emplean nombres de planetas enanos como palabras reservadas, como "Main", "vo
 
 * Operadores Aritméticos:
 En un principio se estableció utilizar nombres de nebulosas pero al momento de realizar las pruebas de código se volvía muy complejo ya que todo serian únicamente palabras, por lo que optamos por buscar signos que fueran similares en la tabla del código ASCII para poder utilizarlos como operadores.
+
+![](https://th.bing.com/th/id/OIG4.3ze1_AFh4v8MjziEJowD?pid=ImgGn)
