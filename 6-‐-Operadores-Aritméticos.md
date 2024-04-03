@@ -1,6 +1,7 @@
 ## ƒ 
 Realiza la suma   de valores o concatenación de cadenas. (alt+159)
 
+ 
 
 ## ± 
 Realiza la resta de   valores. (alt+241)
