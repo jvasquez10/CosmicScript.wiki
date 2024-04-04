@@ -13,13 +13,13 @@ Con esta introducción a las sentencias de control en CosmicScript, nos embarcam
 ## Tierra
 Ejecuta las instrucciones sólo si se cumple una condición.
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/8cd3081a-93a3-4ccb-ad7d-3184535cccab)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/9a9aff9d-daed-43ab-adf5-64423ab80b9c)
 
 
 ## Luna
 Decide qué instrucciones ejecutar dependiendo si una condición es verdadera o falsa.
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/1262f7b1-f53e-40ef-84b0-c2f60b379564)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/3f870350-bc37-4cea-986d-ab16adf96c93)
 
 
 ## Marte - Deimos - Fobos - Dione
@@ -32,6 +32,7 @@ Decide qué instrucciones ejecutar dependiendo si una condición es verdadera o 
 * Dione: Es utilizada para detener la ejecución de un ciclo iterativo de un bloque de Marte.
 
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/f3654657-b737-49cb-ae43-5e5b8c1bc11d)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463810/295dfbf3-c2ad-45a3-b7cd-a92ef9468bbb)
+
 
 ***
