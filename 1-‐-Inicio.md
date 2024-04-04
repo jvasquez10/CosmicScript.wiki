@@ -10,30 +10,27 @@ El diseño de este nuevo lenguaje de programación se basa en nombres extraídos
 ## **Características**
 
 * Sentencias de Control:
-Utilizamos nombres de planetas y lunas para las sentencias de control. Por ejemplo, "Tierra" para "if", "Luna" para "else", "Marte" para "switch", y sus lunas respectivas para "case" y "default".
+Utilizamos nombres de planetas y lunas para las sentencias de control. Por ejemplo, "Tierra", "Luna", "Marte"y sus lunas respectivas.
 
 * Bucles:
-Los diferentes tipos de bucles están representados por nombres de planetas, como "Venus" para "do-while", "Mercurio" para "while", y "Júpiter" para "for".
-
-* Input y Output:
-Operaciones de entrada y salida se realizan con nombres de estrellas, como "Sol" para "input" y "Sirio" para "output".
+Los diferentes tipos de bucles están representados por nombres de planetas y lunas, como "Jano" "Saturno" y "Júpiter".
 
 * Variables:
-Los tipos de datos se representan con nombres de lunas de Júpiter, como "Europa" para "int", "Io" para "float", etc.
+Los tipos de datos se representan con nombres de lunas de Júpiter, "Europa", "Io" etc.
 
 * Modificadores de Acceso:
-Utilizamos nombres de galaxias como modificadores de acceso, como "Andromeda" para "public", "GalaxTriangulo" para "private", y "ViaLactea" para "protected".
+Utilizamos nombres de galaxias como modificadores de acceso, como "Andromeda", "GalaxTriangulo" y "ViaLactea".
 
 * Excepciones:
-Las excepciones se manejan con nombres de cometas, como "Hale" para "try" y "Bop" para "catch".
+Las excepciones se manejan con nombres de cometas, como "Hale" y "Bop".
 
 * Comentarios:
-Utilizamos nombres de cometas para diferentes tipos de comentarios, como "// Ison" para comentarios de línea y "/* Shoemaker */" para comentarios de bloque.
+Utilizamos nombres de cometas para diferentes tipos de comentarios, "Ison" para comentarios de línea y "Shoemaker" para abrir para comentarios de bloque y "Levy" para cerrar.
 
 * Palabras Reservadas:
-Se emplean nombres de planetas enanos como palabras reservadas, como "Main", "void", "Class", etc., para definir elementos esenciales del lenguaje.
+Se emplean nombres de planetas enanos como palabras reservadas como, "Ceres", "Pluton", "Makemake" etc.
 
 * Operadores Aritméticos:
-En un principio se estableció utilizar nombres de nebulosas pero al momento de realizar las pruebas de código se volvía muy complejo ya que todo serian únicamente palabras, por lo que optamos por buscar signos que fueran similares en la tabla del código ASCII para poder utilizarlos como operadores.
+En un principio se estableció utilizar nombres de nebulosas pero al momento de realizar las pruebas de código se volvía muy complejo ya que todo serian únicamente palabras, por lo que optamos por buscar signos que fueran como signos extraños en la tabla del código ASCII para poder utilizarlos como operadores.
 
 ![](https://th.bing.com/th/id/OIG4.3ze1_AFh4v8MjziEJowD?pid=ImgGn)
