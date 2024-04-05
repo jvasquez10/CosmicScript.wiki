@@ -75,71 +75,69 @@ Utilizado para realizar una operación lógica AND entre dos expresiones boolean
 ## ║ 
 Utilizado para realizar una operación lógica OR entre dos expresiones booleanas. (alt+186)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/5561a33f-a24b-4c70-a22e-c79247783ed3)
-
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/a62b071f-1f8f-46f0-9e7d-037cde72fab4)
 
 ## ¢ 
 Módulo, devuelve el resto de una división. (alt+189)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/c7ae00a9-1c9e-463d-b395-0f2fd1b07298)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/6c67283a-6a79-4c4c-b47f-b79e83f8a3af)
 
 
 ## ¦ 
 Utilizado para delimitar cadenas de texto en Java. (alt+221)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/1f6343de-271c-4c48-b9c0-4f2c7d099090)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/88d80f8d-44ac-499f-8d9b-9a688293d848)
 
 
 ## └ 
 Utilizado para agrupar expresiones y   controlar el orden de evaluación en operaciones matemáticas o en llamadas a   métodos. (alt+192)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/8dac749b-07c8-4940-a7fa-5afd28e87764)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/ddfd5f52-60ea-46d4-aade-4f4aee98fdf8)
 
 
 ## ┘ 
 Utilizado para cerrar   grupos de expresiones. (alt+217)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/ca878623-c4b2-469a-8a62-0f09a36f9b82)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/b70fc4d7-b0bf-4bb7-a325-b09c04b8b303)
 
 
-├ 
+## ├ 
 Utilizado para   delimitar bloques de código en Java. (alt+195)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/5fc8cf9f-eba4-476d-be0e-2f47c0723f5c)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/67fbb22e-1b61-487e-aa07-40ab1956c0d7)
 
 
 ## ┤ 
+
 Utilizado para cerrar   bloques de código. (alt+180)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/f8e46ea1-5ea1-426b-918e-6191473e6516)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/73d60e0e-1948-4eb0-8bda-d0d018e32895)
 
 
-ƒƒ 
+## ƒƒ 
 Operador utilizado   para aumentar el valor de una variable en uno. (alt+159) *2
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/8fb84fa0-e5e3-4cfc-80a7-18d63eddd91d)
-
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/cbd90dcf-2c5b-44dc-aeae-0b666bfc5a98)
 
 ## ±± 
 Operador utilizado   para disminuir el valor de una variable en uno. (alt+241) *2
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/5d3cf55e-402c-490c-ae15-3a0fbf3395cd)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/3b662f1d-42cf-4cfd-a76d-324283680042)
 
 
 ## ° 
 Utilizado para delimitar caracteres   individuales en Java. (alt+248)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/f03736da-238e-4ff4-87a0-e86c536e871c)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/599bf844-f8d4-4948-9553-78a705ea4c86)
 
 
 ## ┌ 
 La declaración de un   array. (alt+218)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/9bf85fce-8a43-48ed-b3fc-c8266af8cb23)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/190e9160-60f2-41cc-b3e6-ed95398f9da8)
 
 
 ## ┐ 
 La declaración de un   array. (alt+191)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/ad1d6aa2-f73c-499a-9a20-3db243f7b1fc)
-
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/982fcfa2-578a-4427-a48c-f5884d82ce81)
