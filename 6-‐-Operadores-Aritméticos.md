@@ -2,26 +2,27 @@
 Realiza la suma   de valores o concatenación de cadenas. (alt+159)
 
  
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/1f2b9429-7199-40ad-8e32-a453911f373e)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/3e32063b-d1a0-40b1-b2d8-10c41c5937d9)
+
 
 
 ## ± 
 Realiza la resta de   valores. (alt+241)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/1bc8aa3d-4103-4102-b1ba-f2043c514b38)
+
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/c5cc34cc-a93c-418a-9164-2f6a11ab8dec)
 
 
 ## ¥ 
 Realiza la   multiplicación de valores. (alt+190)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/fe3118c0-f208-4957-baa0-4f719c46721d)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/e1d76cad-79cc-415f-bec4-dc5df61a6fdf)
 
 
 ## \ 
 Realiza la División   de valores.(alt+92)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/233659ec-a950-41fd-9559-4a9c8386ea40)
-
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/074df17a-638d-4387-85fd-252ac90b2472)
 
 ## ‗ 
 Operador de   Asignación. (alt+242)
@@ -38,37 +39,37 @@ Utilizado para   comparar si dos valores son iguales. (alt+242)*2
 ## ╚ 
 Utilizado para verificar si un valor es menor que otro. (alt+200)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/e7cbab96-c0a9-4c0b-8bb4-b32bd6dd947d)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/02e78c97-0108-4572-9b21-9a5c769caf66)
 
 
 ## ╝ 
 Utilizado para verificar si un valor es mayor que otro. (alt+188)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/f3f82460-04a6-4a4d-9ea3-35cb21948456)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/50884b6d-d7e1-4625-9ed5-a004e40766f3)
 
 
 ## ‗╝ 
 Utilizado para verificar si un valor es mayor o igual que otro. (alt+242 + alt+188)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/7466dc68-93b2-48e6-ae65-ea3b8625f207)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/7e45163f-ab5a-47b4-8bd2-eff8607145d2)
 
 
 ## ‗╚ 
 Utilizado para verificar si un valor es menor o igual que otro. (alt+242 + alt+242)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/34b6eea5-ffbc-4faa-be88-315628058792)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/dcda032e-2c8e-42da-8b5b-16248a197241)
 
 
 ## ┤‗ 
 Utilizado para verificar si dos valores son diferentes. (alt+180 + alt+242)
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/52f034e0-e2ea-4218-b95b-7275424689a0)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/94b4ba0a-1d87-4583-96cc-ca7fcfc5cbfe)
 
 
 ## µµ 
 Utilizado para realizar una operación lógica AND entre dos expresiones booleanas. (alt+230) *2
 
-![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/3710429e-3fda-4a49-81ec-003b60b1fb44)
+![image](https://github.com/jvasquez10/CosmicScript/assets/116463784/58077c92-c8b2-4f17-813f-3052b366ceb5)
 
 
 ## ║ 
